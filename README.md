@@ -49,7 +49,7 @@ Here is what I will need from you:
    - Your name along with mine in the hacking credits
    - The Enterprise's destruct password *altered in the binary* to bypass the verification.
 2. At least one screenshot of your terminal running the game, with your hacking credit name showing.
-3. A writeup with the following info:
+3. A writeup with *at a minimum* the following info:
     - The offsets of the locations changed
     - Which value each offset now contains
     - The original password that was set
